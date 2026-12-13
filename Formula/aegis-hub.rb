@@ -1,15 +1,15 @@
 class AegisHub < Formula
   desc "Connect Aegis agents to Slack"
   homepage "https://github.com/bradodarb/aegis-dist"
-  version "0.1.0"
+  version "0.2.0"
   license "Proprietary"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/bradodarb/aegis-dist/releases/download/hub-v0.1.0/aegis-hub-0.1.0-macos-arm64.tar.gz"
-      sha256 "1629bb8272ba8dc0b977d05e41fcf2a74679da75e33a7d0c87aa0ce7fe3bad2e"
+      url "https://github.com/bradodarb/aegis-dist/releases/download/hub-v0.2.0/aegis-hub-0.2.0-macos-arm64.tar.gz"
+      sha256 "850e710f6f74040d0f991bd99f8b571b816ae03aab12e6ad1a3723dd226fc518"
     end
     on_intel do
       odie "aegis-hub: this release supports macOS on Apple silicon only"
